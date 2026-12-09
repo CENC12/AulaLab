@@ -11,14 +11,7 @@ import cl.duoc.aulalab.model.TallerQuimica;
 
 import java.util.List;
 
-/**
- * Centraliza las operaciones sobre instituciones y solicitudes.
- * <p>
- * Es la única clase con la que conversan los controladores. Depende de las interfaces
- * InstitucionDAO y ReservaDAO (inyectadas por constructor), nunca de su implementación concreta.
- * Aquí se aplican las reglas que necesitan consultar el almacenamiento: código duplicado y
- * máximo de solicitudes activas por tipo (variante R3).
- */
+
 public class TallerRepository {
 
     public static final int MAXIMO_ACTIVAS_QUIMICA = 10;
@@ -40,10 +33,7 @@ public class TallerRepository {
         return institucionDAO.obtenerTodas();
     }
 
-    /**
-     * Registra una solicitud nueva. Si la institución es nueva, también la registra.
-     * Todas las validaciones se hacen antes de guardar nada.
-     */
+
     public void registrar(ReservaTaller reserva, boolean institucionNueva)
             throws CodigoDuplicadoException, LimiteActivasException, PersistenciaException {
         if (reservaDAO.existeCodigo(reserva.getCodigo())) {
@@ -54,10 +44,7 @@ public class TallerRepository {
         reservaDAO.insertar(reserva);
     }
 
-    /**
-     * Modifica una solicitud existente (el código no cambia). Si la institución es nueva,
-     * también la registra.
-     */
+
     public void actualizar(ReservaTaller reserva, boolean institucionNueva)
             throws CodigoDuplicadoException, LimiteActivasException, PersistenciaException {
         validarLimiteActivas(reserva);
@@ -71,7 +58,7 @@ public class TallerRepository {
 
     // ---------------------------------------------------------------- apoyo
 
-    /** Variante R3: máximo de solicitudes activas (no Finalizadas) por tipo. */
+
     private void validarLimiteActivas(ReservaTaller reserva) throws LimiteActivasException, PersistenciaException {
         if (!reserva.estaActiva()) {
             return;

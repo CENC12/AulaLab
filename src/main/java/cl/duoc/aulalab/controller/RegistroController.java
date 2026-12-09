@@ -16,15 +16,10 @@ import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
 import javafx.stage.Stage;
 
-/**
- * Controlador del formulario secundario: registra una solicitud nueva o edita una existente.
- * Recibe el repositorio y la solicitud a editar desde MainController mediante inicializar().
- */
 public class RegistroController {
 
     private TallerRepository repository;
 
-    /** Solicitud que se está editando; null cuando el formulario registra una nueva. */
     private ReservaTaller reservaEnEdicion;
     private boolean guardado;
 

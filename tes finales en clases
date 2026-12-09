@@ -1,0 +1,356 @@
+warning: in the working copy of 'src/main/java/cl/duoc/aulalab/App.java', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main/java/cl/duoc/aulalab/Launcher.java', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main/java/cl/duoc/aulalab/conexion/ConexionBD.java', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main/java/cl/duoc/aulalab/controller/MainController.java', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main/java/cl/duoc/aulalab/controller/RegistroController.java', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main/java/cl/duoc/aulalab/dao/InstitucionDAO.java', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main/java/cl/duoc/aulalab/dao/PersistenciaException.java', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main/java/cl/duoc/aulalab/dao/ReservaDAO.java', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main/java/cl/duoc/aulalab/dao/ReservaMySQLDAO.java', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main/java/cl/duoc/aulalab/exception/CodigoDuplicadoException.java', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main/java/cl/duoc/aulalab/exception/LimiteActivasException.java', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main/java/cl/duoc/aulalab/exception/ReglaNegocioException.java', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main/java/cl/duoc/aulalab/model/Institucion.java', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main/java/cl/duoc/aulalab/model/ReservaTaller.java', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main/java/cl/duoc/aulalab/model/Resumible.java', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main/java/cl/duoc/aulalab/model/TallerQuimica.java', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main/java/cl/duoc/aulalab/model/TallerRobotica.java', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main/java/cl/duoc/aulalab/repository/TallerRepository.java', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/src/main/java/cl/duoc/aulalab/App.java b/src/main/java/cl/duoc/aulalab/App.java[m
+[1mindex 08d4563..e803858 100644[m
+[1m--- a/src/main/java/cl/duoc/aulalab/App.java[m
+[1m+++ b/src/main/java/cl/duoc/aulalab/App.java[m
+[36m@@ -5,12 +5,10 @@[m [mimport javafx.fxml.FXMLLoader;[m
+ import javafx.scene.Scene;[m
+ import javafx.stage.Stage;[m
+ [m
+[31m-/**[m
+[31m- * Carga la ventana principal definida en main-view.fxml y aplica la hoja de estilos.[m
+[31m- */[m
+[32m+[m
+ public class App extends Application {[m
+ [m
+[31m-    /** @return ruta de la hoja de estilos CSS propia de AulaLab (RF7). */[m
+[32m+[m
+     public static String hojaEstilos() {[m
+         return App.class.getResource("css/aulalab.css").toExternalForm();[m
+     }[m
+[1mdiff --git a/src/main/java/cl/duoc/aulalab/Launcher.java b/src/main/java/cl/duoc/aulalab/Launcher.java[m
+[1mindex d6631bc..488a030 100644[m
+[1m--- a/src/main/java/cl/duoc/aulalab/Launcher.java[m
+[1m+++ b/src/main/java/cl/duoc/aulalab/Launcher.java[m
+[36m@@ -2,9 +2,7 @@[m [mpackage cl.duoc.aulalab;[m
+ [m
+ import javafx.application.Application;[m
+ [m
+[31m-/**[m
+[31m- * Punto de entrada de la aplicación. Ejecuta esta clase para iniciar AulaLab.[m
+[31m- */[m
+[32m+[m
+ public class Launcher {[m
+ [m
+     public static void main(String[] args) {[m
+[1mdiff --git a/src/main/java/cl/duoc/aulalab/conexion/ConexionBD.java b/src/main/java/cl/duoc/aulalab/conexion/ConexionBD.java[m
+[1mindex 5564cc0..6c0cbf6 100644[m
+[1m--- a/src/main/java/cl/duoc/aulalab/conexion/ConexionBD.java[m
+[1m+++ b/src/main/java/cl/duoc/aulalab/conexion/ConexionBD.java[m
+[36m@@ -4,19 +4,8 @@[m [mimport java.sql.Connection;[m
+ import java.sql.DriverManager;[m
+ import java.sql.SQLException;[m
+ [m
+[31m-/**[m
+[31m- * Reúne los datos de conexión a la base de datos y entrega conexiones.[m
+[31m- * Ninguna otra clase debe contener estos datos.[m
+[31m- */[m
+ public class ConexionBD {[m
+ [m
+[31m-    // =====================================================================[m
+[31m-    // Completa los datos de conexión de tu laboratorio.[m
+[31m-    //[m
+[31m-    //   Formato de URL según el motor:[m
+[31m-    //     MySQL  -> jdbc:mysql://<servidor>:<puerto>/<base_de_datos>[m
+[31m-    //     Oracle -> jdbc:oracle:thin:@<servidor>:<puerto>/<servicio>[m
+[31m-    // =====================================================================[m
+     private static final String URL = "jdbc:mysql://localhost:3306/aulalab";[m
+     private static final String USUARIO = "alumno_java";[m
+     private static final String CLAVE = "DUOC2026";[m
+[36m@@ -24,10 +13,6 @@[m [mpublic class ConexionBD {[m
+     private ConexionBD() {[m
+     }[m
+ [m
+[31m-    /**[m
+[31m-     * @return una conexión abierta a la base de datos. Quien la utiliza debe cerrarla.[m
+[31m-     * @throws SQLException si no es posible conectarse.[m
+[31m-     */[m
+     public static Connection getConnection() throws SQLException {[m
+         return DriverManager.getConnection(URL, USUARIO, CLAVE);[m
+     }[m
+[1mdiff --git a/src/main/java/cl/duoc/aulalab/controller/MainController.java b/src/main/java/cl/duoc/aulalab/controller/MainController.java[m
+[1mindex 0e3245d..b35e226 100644[m
+[1m--- a/src/main/java/cl/duoc/aulalab/controller/MainController.java[m
+[1m+++ b/src/main/java/cl/duoc/aulalab/controller/MainController.java[m
+[36m@@ -30,13 +30,8 @@[m [mimport javafx.stage.Stage;[m
+ import java.io.IOException;[m
+ import java.util.Optional;[m
+ [m
+[31m-/**[m
+[31m- * Controlador de la ventana principal: búsqueda, tabla y área de mensajes.[m
+[31m- * Accede a los datos únicamente a través de TallerRepository.[m
+[31m- */[m
+ public class MainController {[m
+ [m
+[31m-    // El repositorio recibe los DAO por sus interfaces (InstitucionDAO y ReservaDAO).[m
+     private final TallerRepository repository =[m
+             new TallerRepository(new InstitucionMySQLDAO(), new ReservaMySQLDAO());[m
+ [m
+[36m@@ -66,13 +61,11 @@[m [mpublic class MainController {[m
+                 new SimpleStringProperty(ReservaTaller.formatearValor(c.getValue().calcularValor())));[m
+         tabla.setPlaceholder(new Label("No hay solicitudes para mostrar."));[m
+ [m
+[31m-        // Tabla -> lista ordenable -> lista filtrada -> lista observable con los datos.[m
+         reservasFiltradas = new FilteredList<>(reservas, r -> true);[m
+         SortedList<ReservaTaller> ordenadas = new SortedList<>(reservasFiltradas);[m
+         ordenadas.comparatorProperty().bind(tabla.comparatorProperty());[m
+         tabla.setItems(ordenadas);[m
+ [m
+[31m-        // Variante I3: selector de tipo combinado con la búsqueda en tiempo real (RF3).[m
+         cbFiltroTipo.setItems(FXCollections.observableArrayList([m
+                 ReservaTaller.TODOS, TallerQuimica.TIPO, TallerRobotica.TIPO));[m
+         cbFiltroTipo.setValue(ReservaTaller.TODOS);[m
+[36m@@ -126,9 +119,7 @@[m [mpublic class MainController {[m
+         }[m
+     }[m
+ [m
+[31m-    // ---------------------------------------------------------------- apoyo[m
+ [m
+[31m-    /** Abre el formulario secundario: vacío para registrar o precargado para editar. */[m
+     private void abrirFormulario(ReservaTaller aEditar) {[m
+         try {[m
+             FXMLLoader loader = new FXMLLoader(App.class.getResource("view/registro-view.fxml"));[m
+[36m@@ -158,7 +149,6 @@[m [mpublic class MainController {[m
+         }[m
+     }[m
+ [m
+[31m-    /** Vuelve a leer todas las solicitudes desde la base de datos y las muestra en la tabla. */[m
+     private void cargarTabla() {[m
+         try {[m
+             reservas.setAll(repository.obtenerTodas());[m
+[1mdiff --git a/src/main/java/cl/duoc/aulalab/controller/RegistroController.java b/src/main/java/cl/duoc/aulalab/controller/RegistroController.java[m
+[1mindex 4aac94a..658e9d2 100644[m
+[1m--- a/src/main/java/cl/duoc/aulalab/controller/RegistroController.java[m
+[1m+++ b/src/main/java/cl/duoc/aulalab/controller/RegistroController.java[m
+[36m@@ -16,15 +16,10 @@[m [mimport javafx.scene.control.Label;[m
+ import javafx.scene.control.TextField;[m
+ import javafx.stage.Stage;[m
+ [m
+[31m-/**[m
+[31m- * Controlador del formulario secundario: registra una solicitud nueva o edita una existente.[m
+[31m- * Recibe el repositorio y la solicitud a editar desde MainController mediante inicializar().[m
+[31m- */[m
+ public class RegistroController {[m
+ [m
+     private TallerRepository repository;[m
+ [m
+[31m-    /** Solicitud que se está editando; null cuando el formulario registra una nueva. */[m
+     private ReservaTaller reservaEnEdicion;[m
+     private boolean guardado;[m
+ [m
+[1mdiff --git a/src/main/java/cl/duoc/aulalab/dao/InstitucionDAO.java b/src/main/java/cl/duoc/aulalab/dao/InstitucionDAO.java[m
+[1mindex c4c692e..5fe8595 100644[m
+[1m--- a/src/main/java/cl/duoc/aulalab/dao/InstitucionDAO.java[m
+[1m+++ b/src/main/java/cl/duoc/aulalab/dao/InstitucionDAO.java[m
+[36m@@ -4,20 +4,15 @@[m [mimport cl.duoc.aulalab.model.Institucion;[m
+ [m
+ import java.util.List;[m
+ [m
+[31m-/**[m
+[31m- * Operaciones de almacenamiento de las instituciones.[m
+[31m- * <p>[m
+[31m- * Si una operación no puede completarse, debe lanzar PersistenciaException con un[m
+[31m- * mensaje que indique qué operación falló.[m
+[31m- */[m
+[32m+[m
+[32m+[m
+ public interface InstitucionDAO {[m
+ [m
+[31m-    /** @return todas las instituciones almacenadas. */[m
+[32m+[m
+     List<Institucion> obtenerTodas() throws PersistenciaException;[m
+ [m
+[31m-    /** @return true si ya existe una institución con ese código. */[m
+[32m+[m
+     boolean existeCodigo(String codigo) throws PersistenciaException;[m
+ [m
+[31m-    /** Guarda una institución nueva. */[m
+     void insertar(Institucion institucion) throws PersistenciaException;[m
+ }[m
+[1mdiff --git a/src/main/java/cl/duoc/aulalab/dao/PersistenciaException.java b/src/main/java/cl/duoc/aulalab/dao/PersistenciaException.java[m
+[1mindex 8a96f84..efec170 100644[m
+[1m--- a/src/main/java/cl/duoc/aulalab/dao/PersistenciaException.java[m
+[1m+++ b/src/main/java/cl/duoc/aulalab/dao/PersistenciaException.java[m
+[36m@@ -1,8 +1,5 @@[m
+ package cl.duoc.aulalab.dao;[m
+ [m
+[31m-/**[m
+[31m- * Error de almacenamiento. Su mensaje se muestra en el área de mensajes de la ventana.[m
+[31m- */[m
+ public class PersistenciaException extends Exception {[m
+ [m
+     private static final long serialVersionUID = 1L;[m
+[1mdiff --git a/src/main/java/cl/duoc/aulalab/dao/ReservaDAO.java b/src/main/java/cl/duoc/aulalab/dao/ReservaDAO.java[m
+[1mindex fff0dc1..f4314da 100644[m
+[1m--- a/src/main/java/cl/duoc/aulalab/dao/ReservaDAO.java[m
+[1m+++ b/src/main/java/cl/duoc/aulalab/dao/ReservaDAO.java[m
+[36m@@ -4,36 +4,17 @@[m [mimport cl.duoc.aulalab.model.ReservaTaller;[m
+ [m
+ import java.util.List;[m
+ [m
+[31m-/**[m
+[31m- * Operaciones de almacenamiento de las solicitudes de taller.[m
+[31m- * <p>[m
+[31m- * Si una operación no puede completarse, debe lanzar PersistenciaException con un[m
+[31m- * mensaje que indique qué operación falló; la ventana muestra ese mensaje.[m
+[31m- */[m
+ public interface ReservaDAO {[m
+ [m
+[31m-    /**[m
+[31m-     * @return todas las solicitudes almacenadas, cada una como objeto de su tipo[m
+[31m-     *         (TallerQuimica o TallerRobotica), con su institución y todos sus datos.[m
+[31m-     */[m
+     List<ReservaTaller> obtenerTodas() throws PersistenciaException;[m
+ [m
+[31m-    /** @return true si ya existe una solicitud con ese código. */[m
+     boolean existeCodigo(String codigo) throws PersistenciaException;[m
+ [m
+[31m-    /**[m
+[31m-     * @param tipo            TallerQuimica o TallerRobotica.[m
+[31m-     * @param codigoExcluido  código de una solicitud que no debe contarse (usa "" para no excluir).[m
+[31m-     * @return cantidad de solicitudes del tipo que no están Finalizadas.[m
+[31m-     */[m
+     int contarActivas(String tipo, String codigoExcluido) throws PersistenciaException;[m
+ [m
+[31m-    /** Guarda una solicitud nueva con todos sus datos, incluidos los propios de su tipo. */[m
+     void insertar(ReservaTaller reserva) throws PersistenciaException;[m
+ [m
+[31m-    /** Modifica todos los datos de la solicitud que tiene el mismo código. */[m
+     void actualizar(ReservaTaller reserva) throws PersistenciaException;[m
+ [m
+[31m-    /** Elimina la solicitud con el código indicado. */[m
+     void eliminar(String codigo) throws PersistenciaException;[m
+ }[m
+[1mdiff --git a/src/main/java/cl/duoc/aulalab/dao/ReservaMySQLDAO.java b/src/main/java/cl/duoc/aulalab/dao/ReservaMySQLDAO.java[m
+[1mindex 2a3eb98..ad257e6 100644[m
+[1m--- a/src/main/java/cl/duoc/aulalab/dao/ReservaMySQLDAO.java[m
+[1m+++ b/src/main/java/cl/duoc/aulalab/dao/ReservaMySQLDAO.java[m
+[36m@@ -148,8 +148,6 @@[m [mpublic class ReservaMySQLDAO implements ReservaDAO {[m
+         }[m
+     }[m
+ [m
+[31m-    // Asigna descripcion, sesiones, estado, codigo_institucion, participantes, nivel, kit y[m
+[31m-    // modalidad empezando en la posición 'i'. Lo comparten insertar y actualizar.[m
+     private void asignarDatos(PreparedStatement ps, ReservaTaller r, int i) throws SQLException {[m
+         ps.setString(i, r.getDescripcion());[m
+         ps.setInt(i + 1, r.getSesiones());[m
+[1mdiff --git a/src/main/java/cl/duoc/aulalab/exception/CodigoDuplicadoException.java b/src/main/java/cl/duoc/aulalab/exception/CodigoDuplicadoException.java[m
+[1mindex f5eef02..95cccfd 100644[m
+[1m--- a/src/main/java/cl/duoc/aulalab/exception/CodigoDuplicadoException.java[m
+[1m+++ b/src/main/java/cl/duoc/aulalab/exception/CodigoDuplicadoException.java[m
+[36m@@ -1,8 +1,5 @@[m
+ package cl.duoc.aulalab.exception;[m
+ [m
+[31m-/**[m
+[31m- * Se lanza cuando se intenta registrar un código que ya existe.[m
+[31m- */[m
+ public class CodigoDuplicadoException extends ReglaNegocioException {[m
+ [m
+     private static final long serialVersionUID = 1L;[m
+[1mdiff --git a/src/main/java/cl/duoc/aulalab/exception/LimiteActivasException.java b/src/main/java/cl/duoc/aulalab/exception/LimiteActivasException.java[m
+[1mindex 1fe4f4a..21b97a3 100644[m
+[1m--- a/src/main/java/cl/duoc/aulalab/exception/LimiteActivasException.java[m
+[1m+++ b/src/main/java/cl/duoc/aulalab/exception/LimiteActivasException.java[m
+[36m@@ -1,8 +1,4 @@[m
+ package cl.duoc.aulalab.exception;[m
+[31m-[m
+[31m-/**[m
+[31m- * Se lanza cuando se supera el máximo de solicitudes activas permitido por tipo (variante R3).[m
+[31m- */[m
+ public class LimiteActivasException extends ReglaNegocioException {[m
+ [m
+     private static final long serialVersionUID = 1L;[m
+[1mdiff --git a/src/main/java/cl/duoc/aulalab/exception/ReglaNegocioException.java b/src/main/java/cl/duoc/aulalab/exception/ReglaNegocioException.java[m
+[1mindex ec0544d..44f8c2b 100644[m
+[1m--- a/src/main/java/cl/duoc/aulalab/exception/ReglaNegocioException.java[m
+[1m+++ b/src/main/java/cl/duoc/aulalab/exception/ReglaNegocioException.java[m
+[36m@@ -1,9 +1,5 @@[m
+ package cl.duoc.aulalab.exception;[m
+ [m
+[31m-/**[m
+[31m- * Se lanza cuando una operación incumple una regla del negocio.[m
+[31m- * Su mensaje se muestra al usuario.[m
+[31m- */[m
+ public class ReglaNegocioException extends Exception {[m
+ [m
+     private static final long serialVersionUID = 1L;[m
+[1mdiff --git a/src/main/java/cl/duoc/aulalab/model/Institucion.java b/src/main/java/cl/duoc/aulalab/model/Institucion.java[m
+[1mindex ad559ad..3c78cc7 100644[m
+[1m--- a/src/main/java/cl/duoc/aulalab/model/Institucion.java[m
+[1m+++ b/src/main/java/cl/duoc/aulalab/model/Institucion.java[m
+[36m@@ -3,12 +3,6 @@[m [mpackage cl.duoc.aulalab.model;[m
+ import java.util.Objects;[m
+ import java.util.regex.Pattern;[m
+ [m
+[31m-/**[m
+[31m- * Institución que solicita talleres. Cada institución puede tener cero o muchas solicitudes.[m
+[31m- * <p>[m
+[31m- * El código (ENT-0001) es único e inmutable. Los métodos set rechazan los datos inválidos[m
+[31m- * con una IllegalArgumentException cuyo mensaje explica el motivo.[m
+[31m- */[m
+ public class Institucion {[m
+ [m
+     private static final Pattern PATRON_CODIGO = Pattern.compile("ENT-\\d{4}");[m
+[36m@@ -36,7 +30,7 @@[m [mpublic class Institucion {[m
+         return nombre;[m
+     }[m
+ [m
+[31m-    /** @param nombre no puede ser nulo ni vacío. */[m
+[32m+[m
+     public void setNombre(String nombre) {[m
+         if (nombre == null || nombre.isBlank()) {[m
+             throw new IllegalArgumentException("El nombre de la institución no puede estar vacío.");[m
+[36m@@ -48,7 +42,7 @@[m [mpublic class Institucion {[m
+         return correo;[m
+     }[m
+ [m
+[31m-    /** @param correo obligatorio, con formato válido. */[m
+[32m+[m
+     public void setCorreo(String correo) {[m
+         if (correo == null || correo.isBlank()) {[m
+             throw new IllegalArgumentException("El correo de la institución no puede estar vacío.");[m
+[36m@@ -69,7 +63,7 @@[m [mpublic class Institucion {[m
+         return Objects.hash(codigo);[m
+     }[m
+ [m
+[31m-    /** Texto que se muestra en las listas desplegables. */[m
+[32m+[m
+     @Override[m
+     public String toString() {[m
+         return codigo + " - " + nombre;[m
+[1mdiff --git a/src/main/java/cl/duoc/aulalab/model/ReservaTaller.java b/src/main/java/cl/duoc/aulalab/model/ReservaTaller.java[m
+[1mindex de51fb9..bb9ad4d 100644[m
+[1m--- a/src/main/java/cl/duoc/aulalab/model/ReservaTaller.java[m
+[1m+++ b/src/main/java/cl/duoc/aulalab/model/ReservaTaller.java[m
+[36m@@ -4,13 +4,7 @@[m [mimport java.util.List;[m
+ import java.util.Locale;[m
+ import java.util.regex.Pattern;[m
+ [m
+[31m-/**[m
+[31m- * Datos comunes de todas las solicitudes de taller de AulaLab.[m
+[31m- * <p>[m
+[31m- * El código (LAB-0001) es único e inmutable: se fija al construir la solicitud y no tiene set.[m
+[31m- * Toda solicitud nueva inicia en estado Pendiente. Los métodos set rechazan los datos inválidos[m
+[31m- * con una IllegalArgumentException cuyo mensaje explica el motivo.[m
+[31m- */[m
+[32m+[m
+ public abstract class ReservaTaller implements Resumible {[m
+ [m
+     pu

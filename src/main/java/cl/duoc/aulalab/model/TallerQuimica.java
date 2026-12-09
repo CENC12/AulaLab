@@ -2,11 +2,7 @@ package cl.duoc.aulalab.model;
 
 import java.util.List;
 
-/**
- * Taller de química.
- * <p>
- * Valor: sesiones × participantes × tarifa ($50 si el nivel es inicial, $150 si es avanzado).
- */
+
 public class TallerQuimica extends ReservaTaller {
 
     public static final String TIPO = "TallerQuimica";
@@ -33,7 +29,7 @@ public class TallerQuimica extends ReservaTaller {
         return participantes;
     }
 
-    /** @param participantes entre 1 y 500. */
+
     public void setParticipantes(int participantes) {
         if (participantes < PARTICIPANTES_MINIMOS || participantes > PARTICIPANTES_MAXIMOS) {
             throw new IllegalArgumentException("Los participantes deben estar entre 1 y 500.");
@@ -45,7 +41,7 @@ public class TallerQuimica extends ReservaTaller {
         return nivel;
     }
 
-    /** @param nivel Inicial o Avanzado. */
+
     public void setNivel(String nivel) {
         if (nivel == null || !NIVELES.contains(nivel)) {
             throw new IllegalArgumentException("El nivel debe ser Inicial o Avanzado.");

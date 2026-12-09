@@ -2,12 +2,7 @@ package cl.duoc.aulalab.model;
 
 import java.util.List;
 
-/**
- * Taller de robótica.
- * <p>
- * Valor: sesiones × (tarifa del kit + recargo por modalidad).
- * Kit: básico $2.000, completo $3.500. Modalidad: guiada $0, autónoma $500.
- */
+
 public class TallerRobotica extends ReservaTaller {
 
     public static final String TIPO = "TallerRobotica";
@@ -37,7 +32,7 @@ public class TallerRobotica extends ReservaTaller {
         return kit;
     }
 
-    /** @param kit Básico o Completo. */
+
     public void setKit(String kit) {
         if (kit == null || !KITS.contains(kit)) {
             throw new IllegalArgumentException("El kit debe ser Básico o Completo.");
@@ -49,7 +44,7 @@ public class TallerRobotica extends ReservaTaller {
         return modalidad;
     }
 
-    /** @param modalidad Guiada o Autónoma. */
+
     public void setModalidad(String modalidad) {
         if (modalidad == null || !MODALIDADES.contains(modalidad)) {
             throw new IllegalArgumentException("La modalidad debe ser Guiada o Autónoma.");

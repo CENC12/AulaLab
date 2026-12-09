@@ -30,13 +30,8 @@ import javafx.stage.Stage;
 import java.io.IOException;
 import java.util.Optional;
 
-/**
- * Controlador de la ventana principal: búsqueda, tabla y área de mensajes.
- * Accede a los datos únicamente a través de TallerRepository.
- */
 public class MainController {
 
-    // El repositorio recibe los DAO por sus interfaces (InstitucionDAO y ReservaDAO).
     private final TallerRepository repository =
             new TallerRepository(new InstitucionMySQLDAO(), new ReservaMySQLDAO());
 
@@ -66,13 +61,11 @@ public class MainController {
                 new SimpleStringProperty(ReservaTaller.formatearValor(c.getValue().calcularValor())));
         tabla.setPlaceholder(new Label("No hay solicitudes para mostrar."));
 
-        // Tabla -> lista ordenable -> lista filtrada -> lista observable con los datos.
         reservasFiltradas = new FilteredList<>(reservas, r -> true);
         SortedList<ReservaTaller> ordenadas = new SortedList<>(reservasFiltradas);
         ordenadas.comparatorProperty().bind(tabla.comparatorProperty());
         tabla.setItems(ordenadas);
 
-        // Variante I3: selector de tipo combinado con la búsqueda en tiempo real (RF3).
         cbFiltroTipo.setItems(FXCollections.observableArrayList(
                 ReservaTaller.TODOS, TallerQuimica.TIPO, TallerRobotica.TIPO));
         cbFiltroTipo.setValue(ReservaTaller.TODOS);
@@ -126,9 +119,7 @@ public class MainController {
         }
     }
 
-    // ---------------------------------------------------------------- apoyo
 
-    /** Abre el formulario secundario: vacío para registrar o precargado para editar. */
     private void abrirFormulario(ReservaTaller aEditar) {
         try {
             FXMLLoader loader = new FXMLLoader(App.class.getResource("view/registro-view.fxml"));
@@ -158,7 +149,6 @@ public class MainController {
         }
     }
 
-    /** Vuelve a leer todas las solicitudes desde la base de datos y las muestra en la tabla. */
     private void cargarTabla() {
         try {
             reservas.setAll(repository.obtenerTodas());

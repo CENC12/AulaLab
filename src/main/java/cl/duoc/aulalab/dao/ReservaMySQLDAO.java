@@ -148,8 +148,6 @@ public class ReservaMySQLDAO implements ReservaDAO {
         }
     }
 
-    // Asigna descripcion, sesiones, estado, codigo_institucion, participantes, nivel, kit y
-    // modalidad empezando en la posición 'i'. Lo comparten insertar y actualizar.
     private void asignarDatos(PreparedStatement ps, ReservaTaller r, int i) throws SQLException {
         ps.setString(i, r.getDescripcion());
         ps.setInt(i + 1, r.getSesiones());

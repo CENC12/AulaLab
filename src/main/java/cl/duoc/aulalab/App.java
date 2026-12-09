@@ -5,12 +5,10 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 
-/**
- * Carga la ventana principal definida en main-view.fxml y aplica la hoja de estilos.
- */
+
 public class App extends Application {
 
-    /** @return ruta de la hoja de estilos CSS propia de AulaLab (RF7). */
+
     public static String hojaEstilos() {
         return App.class.getResource("css/aulalab.css").toExternalForm();
     }

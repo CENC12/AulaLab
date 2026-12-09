@@ -1,8 +1,5 @@
 package cl.duoc.aulalab.dao;
 
-/**
- * Error de almacenamiento. Su mensaje se muestra en el área de mensajes de la ventana.
- */
 public class PersistenciaException extends Exception {
 
     private static final long serialVersionUID = 1L;
