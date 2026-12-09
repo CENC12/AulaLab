@@ -64,12 +64,6 @@ public class RegistroController {
         actualizarCamposInstitucion();
     }
 
-    /**
-     * Recibe los datos desde la ventana principal.
-     *
-     * @param repository repositorio con el que se guardan los datos.
-     * @param aEditar    solicitud a editar, o null para registrar una nueva.
-     */
     public void inicializar(TallerRepository repository, ReservaTaller aEditar) {
         this.repository = repository;
         cargarInstituciones();
@@ -78,7 +72,7 @@ public class RegistroController {
         }
     }
 
-    /** @return true si la solicitud se guardó en la base de datos. */
+
     public boolean isGuardado() {
         return guardado;
     }
@@ -117,7 +111,7 @@ public class RegistroController {
         }
     }
 
-    /** Llena el formulario con los datos de la solicitud y bloquea el código y el tipo. */
+
     private void precargar(ReservaTaller reserva) {
         reservaEnEdicion = reserva;
         lblTitulo.setText("Editar solicitud");
@@ -147,7 +141,7 @@ public class RegistroController {
         }
     }
 
-    /** Construye la solicitud según el tipo elegido; ignora los campos deshabilitados. */
+
     private ReservaTaller crearReservaDesdeFormulario() {
         String tipo = cbTipo.getValue();
         if (tipo == null) {
@@ -174,7 +168,7 @@ public class RegistroController {
         return reserva;
     }
 
-    /** @return la institución nueva escrita en el formulario o la existente seleccionada. */
+
     private Institucion obtenerInstitucion() {
         if (chkNuevaInstitucion.isSelected()) {
             return new Institucion(txtEntCodigo.getText(), txtEntNombre.getText(), txtEntCorreo.getText());
@@ -194,7 +188,7 @@ public class RegistroController {
         }
     }
 
-    /** RF6: habilita únicamente los campos propios del tipo elegido. */
+
     private void actualizarCamposPorTipo() {
         boolean esQuimica = TallerQuimica.TIPO.equals(cbTipo.getValue());
         boolean esRobotica = TallerRobotica.TIPO.equals(cbTipo.getValue());
