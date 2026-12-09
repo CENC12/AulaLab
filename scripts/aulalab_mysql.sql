@@ -71,3 +71,4 @@ INSERT INTO reserva_taller (codigo, id_tipo, descripcion, sesiones, estado, codi
     ('LAB-0004', 2, 'Introducción a sensores', 2, 'Pendiente', 'ENT-0001', NULL, NULL, 'Básico', 'Guiada');
 
 -- Consultas de verificacion para pruebas
+-- SELECT * FROM reserva_taller WHERE estado != 'Finalizada';
