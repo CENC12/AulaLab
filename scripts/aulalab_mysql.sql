@@ -69,3 +69,5 @@ INSERT INTO reserva_taller (codigo, id_tipo, descripcion, sesiones, estado, codi
     ('LAB-0002', 2, 'Robots seguidores de línea', 3, 'En proceso', 'ENT-0002', NULL, NULL, 'Completo', 'Autónoma'),
     ('LAB-0003', 1, 'Laboratorio de cristales', 4, 'Finalizada', 'ENT-0003', 25, 'Inicial', NULL, NULL),
     ('LAB-0004', 2, 'Introducción a sensores', 2, 'Pendiente', 'ENT-0001', NULL, NULL, 'Básico', 'Guiada');
+
+-- Consultas de verificacion para pruebas
