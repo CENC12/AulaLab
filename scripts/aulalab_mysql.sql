@@ -72,3 +72,4 @@ INSERT INTO reserva_taller (codigo, id_tipo, descripcion, sesiones, estado, codi
 
 -- Consultas de verificacion para pruebas
 -- SELECT * FROM reserva_taller WHERE estado != 'Finalizada';
+-- SELECT codigo, nombre, correo FROM institucion;
