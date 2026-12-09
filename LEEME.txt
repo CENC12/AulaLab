@@ -1,0 +1,22 @@
+AULALAB - EFT DSY1102 (variantes R3 e I3)
+=========================================
+Ejecución: clase cl.duoc.aulalab.Launcher (o mvn javafx:run).
+Base de datos: ejecuta scripts/aulalab_mysql.sql y completa los datos de
+conexion/ConexionBD.java (URL, USUARIO, CLAVE).
+
+ESTRUCTURA (misma que PataVerde, ampliada)
+  model/        ReservaTaller (abstracta) + TallerQuimica, TallerRobotica,
+                Institucion y la interfaz de negocio Resumible
+  exception/    ReglaNegocioException, CodigoDuplicadoException, LimiteActivasException
+  dao/          InstitucionDAO, ReservaDAO (interfaces), sus implementaciones MySQL
+                y PersistenciaException
+  repository/   TallerRepository: único punto de acceso para los controladores
+  conexion/     ConexionBD
+  controller/   MainController (tabla, búsqueda, filtro) y RegistroController (formulario)
+resources/.../view/main-view.fxml, registro-view.fxml   css/aulalab.css
+
+VARIANTES
+  R3  TallerRepository.validarLimiteActivas: máx. 10 TallerQuimica y 8 TallerRobotica
+      activas (no Finalizadas).
+  I3  Selector Todos / TallerQuimica / TallerRobotica combinado con la búsqueda
+      (ReservaTaller.coincideConBusqueda(texto, tipo)).

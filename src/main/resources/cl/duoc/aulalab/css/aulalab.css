@@ -1,0 +1,68 @@
+/* Hoja de estilos de AulaLab: se aplica a la ventana principal y al formulario secundario. */
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #f4f8f7;
+    -fx-base: #e3efec;
+    -fx-accent: #1f8a70;
+    -fx-focus-color: #1f8a70;
+    -fx-faint-focus-color: #1f8a7033;
+}
+
+.titulo {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #12503f;
+}
+
+.seccion {
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f6f8b;
+    -fx-padding: 6 0 0 0;
+}
+
+.button {
+    -fx-background-color: #1f8a70;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #176e59;
+}
+
+.button:disabled {
+    -fx-opacity: 0.5;
+}
+
+.button.peligro {
+    -fx-background-color: #b3382c;
+}
+
+.button.peligro:hover {
+    -fx-background-color: #8f2a21;
+}
+
+.text-field, .combo-box {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #1f6f8b;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #bfe3d9;
+    -fx-text-background-color: #12503f;
+}
+
+.dialog-pane {
+    -fx-background-color: #f4f8f7;
+}
